@@ -1,7 +1,104 @@
-# IDE
-.vscode/
-.idea/
-.cache/
+# ==========================================
+# Build artifacts
+# ==========================================
 
-# build artifacts
 build/
+cmake-build-*/
+_build/
+Debug/
+Release/
+out/
+bin/
+obj/
+
+# ==========================================
+# CMake
+# ==========================================
+
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+CTestTestfile.cmake
+Makefile
+.ninja_deps
+.ninja_log
+
+# ==========================================
+# STM32CubeIDE / Eclipse
+# ==========================================
+
+.metadata/
+.settings/
+.project
+.cproject
+.mxproject
+
+*.launch
+*.log
+
+# ==========================================
+# STM32CubeMX
+# ==========================================
+
+# Keep .ioc files tracked!
+# Keep generated source and headers tracked!
+
+# ==========================================
+# ARM GCC / compiler artifacts
+# ==========================================
+
+*.o
+*.a
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+*.d
+*.su
+
+# ==========================================
+# Debugging
+# ==========================================
+
+*.launch
+*.svd
+*.jlink
+*.stlink
+
+# ==========================================
+# VS Code
+# ==========================================
+
+.vscode
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+# ==========================================
+# CLion
+# ==========================================
+
+.idea/
+cmake-build-*/
+
+# ==========================================
+# macOS / Windows
+# ==========================================
+
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ==========================================
+# Temporary files
+# ==========================================
+
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
