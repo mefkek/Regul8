@@ -1,4 +1,4 @@
-# Regul8
+# Specification
 
 >    ⢠⠋⠉⠑⠤⣄⠀⠀⠀⠀⠀⠀⠀⣠⠤⠊⠉⠙⡄  
 >    ⣫⠀⣺⢳⣦⠀⡹⠀⠀⠀⠀⠀⢏⠀⣴⢾⣓⠀⢜  
@@ -167,7 +167,7 @@ typedef struct {
 
 ```txt
 | 00001000 | 00001000  | 00000000 00000100 | CRC16 | BYTE      | FLOAT |
-| Seq. nr 8| PARAM SET | SIZE 5            | CRC   | Kp        | 2.0   |
+| Seq. nr 8| PARAM SET | SIZE 4            | CRC   | Kp        | 2.0   |
 ```
 
 ## System Reusability 
