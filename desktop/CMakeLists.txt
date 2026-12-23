@@ -98,5 +98,5 @@ target_link_libraries(regul8_desktop_dependencies INTERFACE
     regul8_asio
 )
 
-add_executable(regul8_desktop src/main.cpp)
+add_executable(regul8_desktop src/main.cpp src/app.cpp)
 target_link_libraries(regul8_desktop PRIVATE regul8_desktop_dependencies)
