@@ -1,4 +1,4 @@
-# Regul8
+# Specification
 
 >    ⢠⠋⠉⠑⠤⣄⠀⠀⠀⠀⠀⠀⠀⣠⠤⠊⠉⠙⡄  
 >    ⣫⠀⣺⢳⣦⠀⡹⠀⠀⠀⠀⠀⢏⠀⣴⢾⣓⠀⢜  
@@ -78,7 +78,7 @@
     - **Incremental encoder signals** (phase-shifted pulses).
     - **Analog current sensor voltage** (0–5V, requiring conditioning for the MCU's 3.3V ADC; 2.5V
         zero-current midpoint, ±20A range, 100mV/A sensitivity).
-- The system's control output is a **PWM signal**, with a selectable frequency of 1 or 10kHz.
+- The system's control output is a **PWM signal**, with a frequency between 1Hz to 10kHz.
 - The regulator algorithm may use a **PID or cascade PID** architecture, with selectable
     anti-windup implementations and an independent sampling period (in multiples of the base timer
     period of 100µs).
@@ -89,7 +89,7 @@
     - Hardware timers for encoder pulse acquisition.
     - ADC (12-bit, 3.3V reference) for analog signals.
 - Signal filtering should be implemented **only if necessary** and should be configurable.
-- Sampling frequency should be in the range of **1–10kHz**.
+- Sampling frequency should be in the range of **1–10kHz** (same as regulator).
 - Sampling jitter should not exceed **10µs** (initial target). It is measured as the deviation in
     time between consecutive sampling sequence start times.
 
@@ -167,7 +167,7 @@ typedef struct {
 
 ```txt
 | 00001000 | 00001000  | 00000000 00000100 | CRC16 | BYTE      | FLOAT |
-| Seq. nr 8| PARAM SET | SIZE 5            | CRC   | Kp        | 2.0   |
+| Seq. nr 8| PARAM SET | SIZE 4            | CRC   | Kp        | 2.0   |
 ```
 
 ## System Reusability 
