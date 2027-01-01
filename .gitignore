@@ -89,6 +89,16 @@ Thumbs.db
 Desktop.ini
 
 # ==========================================
+# KiCAD
+# ==========================================
+
+hardware/*
+!hardware/*.kicad_pro
+!hardware/*.kicad_prl
+!hardware/*.kicad_sym
+!hardware/*.kicad_sch
+
+# ==========================================
 # Temporary files
 # ==========================================
 
