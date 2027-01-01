@@ -59,7 +59,5 @@ float GetCurrentIn(float min, float max);
  * @param out Output value [%]
  * @param min Minimum clamp [%]
  * @param max Maximum clamp [%]
- *
- * @note All ranges are clamped to (-100, 100)% regardless of min and max values
  */
 void SetPWMOut(float out, float min, float max);

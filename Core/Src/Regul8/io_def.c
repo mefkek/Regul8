@@ -66,7 +66,6 @@ float GetCurrentIn(float min, float max) {
 void SetPWMOut(float out, float min, float max)
 {
     out = fminf(fmaxf(out, min), max);          // clamp to user range
-    out = fminf(fmaxf(out, -100.0f), 100.0f);   // clamp to hardware range
 
     HAL_GPIO_WritePin(
         IO_DIRECTION_OUT_PORT,
