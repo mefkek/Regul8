@@ -53,7 +53,7 @@ if(NOT REGUL8_NO_BUILD_FIRMWARE)
 
     # Add sources to executable
     target_sources(${CMAKE_PROJECT_NAME} PRIVATE
-        # Add user sources here
+        Core/Src/Regul8/tmp.c
     )
 
     # Add include paths
